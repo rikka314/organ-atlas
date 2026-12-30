@@ -1,8 +1,8 @@
-# Organ Atlas · 人体器官图谱
+![Organ Atlas · 人体器官图谱](.github/readme/banner.svg)
 
-**[在线查看三维人体图谱](https://rikka314.github.io/organ-atlas/)**
+**[打开图谱](https://rikka314.github.io/organ-atlas/)** · [器官观察](#器官观察) · [其他作品](#其他三维作品) · [下载与署名](#模型下载与署名) · [本地浏览](#本地浏览)
 
-图谱收录了 13 件由 Agent 操作 Blender 生成的人体解剖模型。你可以先在人体上找到器官，再进入「单独观察」，旋转模型，逐层查看内部结构。模型库会持续更新，加入新的器官和已有模型的修订版。
+在人体总览中找到器官，进入「单独观察」，旋转模型、隐藏外层，逐层查看内部结构。图谱收录了 **13 件**由 Agent 操作 Blender 生成的人体解剖模型，后续还会加入新器官和修订版。
 
 [![人体总览，可点开图谱选择器官](preview/overview.png)](https://rikka314.github.io/organ-atlas/)
 
